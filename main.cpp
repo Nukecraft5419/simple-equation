@@ -18,7 +18,7 @@ int main() {
   if (a != 0) {
     x = -b / a;
     /* PRINT THE MESSAGE TO SHOW THE SOLUTION */
-    printf("the solution is x = %f\n", x);
+    printf("The solution is x = %f\n", x);
   } else {
     if (b == 0) {
       /* PRINT THE MESSAGE FOR INDETERMINATE EQUATION */
